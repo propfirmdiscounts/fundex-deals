@@ -1,6 +1,6 @@
 # Fundex Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Fundex discount code is PFD — 10% OFF, which can be applied on the checkout page anytime. The newest is "20% Discount on 1-Step Challenge Pricing".
+As of December 2026, the verified Fundex discount code is PFD — 10% OFF, which can be applied on the checkout page anytime. The newest is "20% Discount on 1-Step Challenge Pricing".
 
 - Code: PFD
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
