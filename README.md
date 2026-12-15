@@ -6,7 +6,7 @@ As of December 2026, the verified Fundex discount code is PFD — 10% OFF, which
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-10-09
-- Trustpilot: [3.1/5 (42 reviews)](https://www.trustpilot.com/review/fundex.gg)
+- Trustpilot: [3/5 (43 reviews)](https://www.trustpilot.com/review/fundex.gg)
 - GitHub repository: [Fundex Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fundex-deals)
 - Activate: [Activate Fundex Discount Code](https://propfirmdiscount.com/go/fundex)
 - Firm page: [Fundex Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/fundex/)
