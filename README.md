@@ -2,6 +2,10 @@
 
 As of December 2026, the verified Fundex discount code is PFD — 10% OFF, which can be applied on the checkout page anytime. The newest is "20% Discount on 1-Step Challenge Pricing".
 
+> A single evaluation route keeps this Fundex profile focused: company information, contact details and trader reviews, plus regular fees by account size for the 2-Step Classic challenge. Forex/CFD traders can weigh the entry fee directly against profit target, drawdown, consistency, profit split and payout rules, with the firm's live-market, on-chain verification positioning explained in the profile. Current deals and discount codes are listed on the separate Fundex deals page.
+>
+> — Fundex, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/fundex.gg)
+
 - Code: PFD
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
